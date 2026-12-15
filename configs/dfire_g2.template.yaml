@@ -1,0 +1,6 @@
+path: data/DFire  # D-Fire root (train/val/test with images/ and labels/)
+train: data/lists/dfire_g2_train.txt
+val: data/lists/dfire_g2_val.txt
+test: data/lists/dfire_g2_test.txt
+nc: 2
+names: ['smoke', 'fire']

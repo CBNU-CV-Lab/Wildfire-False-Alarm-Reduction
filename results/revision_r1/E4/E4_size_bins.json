@@ -1,0 +1,12 @@
+{
+ "created": "2026-12-14 21:06:36",
+ "rule": "DEF smoke TP GT \uc815\uaddc\ud654 \uba74\uc801(10 run \ud569\uce68) 3\ubd84\uc704",
+ "n": 32136,
+ "q33": 0.4967075376157407,
+ "q67": 0.7499035493827161,
+ "bins": [
+  "small: a < q33",
+  "medium: q33 \u2264 a < q67",
+  "large: a \u2265 q67"
+ ]
+}

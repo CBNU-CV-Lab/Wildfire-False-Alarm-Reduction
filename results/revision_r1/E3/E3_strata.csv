@@ -1,0 +1,13 @@
+stratum,population,existing_F120,existing_units,unjudged,selected
+C1|v8n|DUP3600_only,4673,50,1306,3317,30
+C1|v8n|G3600_only,2099,33,758,1308,30
+C1|waam|DUP3600_only,4129,60,1302,2767,30
+C1|waam|G3600_only,1532,29,668,835,30
+C3-Base|v8n|D_only,3892,29,1010,2853,30
+C3-Base|v8n|V-ext_only,91,5,32,54,30
+C3-Base|waam|D_only,3843,33,1080,2730,30
+C3-Base|waam|V-ext_only,121,4,37,80,30
+C3-HN3600|v8n|D_only,1214,19,564,631,30
+C3-HN3600|v8n|V-ext_only,107,2,55,50,30
+C3-HN3600|waam|D_only,900,10,510,380,30
+C3-HN3600|waam|V-ext_only,64,2,34,28,28

@@ -1,0 +1,20 @@
+pool_id,role,n,criteria,order_seed,parent,list_file,md5,note
+COCO_cand15600,후보 추출,15600,COCO train2017에서 불·연기 캡션(정규식) 제외 후 무작위 추출,pandas sample random_state=42 (gpool_fetch.py),COCO train2017,gpool/candidates.csv,b9e9f86d,n_ok=15600; 육안 불 제외 40
+G_probe3000,평가 전용,3000,"후보 추출 순서 앞 3,000",추출 순서,COCO_cand15600,probe_G_coco3000.txt,1a0a8e66,학습에 쓰지 않음
+G_pool10000(RAND pool),학습 풀,10000,"후보 추출 순서 다음 10,000",추출 순서,COCO_cand15600,g10000.txt,2e2d0516,RAND 표본 4개 모두 여기서 뽑음
+G_spare2560,예비,2560,후보 추출 순서 나머지,추출 순서,COCO_cand15600,gpool/manifest_frozen.csv(role=spare),,
+HARD_cand12560,HARD 후보,12560,G_pool10000 + G_spare2560 (w51_select.py),-,COCO_cand15600,-,,"RAND pool(10,000)은 이 집합의 부분집합"
+RAND G1000,RAND 표본,1000,g10000[:1000] (앞부분),추출 순서,G_pool10000,g1000.txt,7bed23ce,풀 1000 / 예비 0
+RAND rA,RAND 표본,1000,g10000[1000:]의 순열 [0:1000],RandomState(261020),G_pool10000,g1000_rA.txt,774e454a,풀 1000 / 예비 0
+RAND rB,RAND 표본,1000,같은 순열 [1000:2000],RandomState(261020),G_pool10000,g1000_rB.txt,d75346cb,풀 1000 / 예비 0
+RAND rC,RAND 표본,1000,같은 순열 [2000:3000],RandomState(261020),G_pool10000,g1000_rC.txt,a9bd1793,풀 1000 / 예비 0
+HARD waam s3,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_waam_s3.txt,44634bbf,풀 808 / 예비 192
+HARD waam s4,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_waam_s4.txt,d9b4612c,풀 819 / 예비 181
+HARD waam s5,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_waam_s5.txt,3136513b,풀 810 / 예비 190
+HARD waam s6,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_waam_s6.txt,ebbce3fb,풀 804 / 예비 196
+HARD waam s7,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_waam_s7.txt,67a43d95,풀 806 / 예비 194
+HARD v8n s3,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_v8n_s3.txt,460cad75,풀 809 / 예비 191
+HARD v8n s4,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_v8n_s4.txt,b2b34477,풀 811 / 예비 189
+HARD v8n s5,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_v8n_s5.txt,5bb2da60,풀 815 / 예비 185
+HARD v8n s6,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_v8n_s6.txt,0421f24d,풀 817 / 예비 183
+HARD v8n s7,HARD 표본,1000,"HARD_cand12560에서 h(그 seed Base의 conf 0.01 추론 최대 conf) 상위 1,000, 동률 파일명순",-,HARD_cand12560,w51_ghard_v8n_s7.txt,a9a00671,풀 801 / 예비 199

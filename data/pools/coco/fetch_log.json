@@ -1,0 +1,11 @@
+{
+ "date": "2026-10-02 07:18:01",
+ "source": "COCO train2017 (images.cocodataset.org)",
+ "n_total": 118287,
+ "n_caption_excluded": 3421,
+ "n_requested": 15600,
+ "n_ok": 15600,
+ "seed": 42,
+ "kw": "\\b(fire|fires|fired|flame|flames|flaming|blaze|blazing|smoke|smokes|smoking|smoky|smokey|smoked|candle|candles|candlelight|fireplace|bonfire|campfire|burn|burns|burning|burnt|burned|torch|torches|lighter|cigarette|cigarettes|cigar|cigars|fireworks|firework|lava|volcano|explosion|exhaust|chimney|incense|ember|embers|ashes|wildfire|grilling|barbecue|barbeque|bbq|flambe|welding|sparks|sparkler|sparklers|lantern|lanterns)\\b",
+ "sec": 543
+}

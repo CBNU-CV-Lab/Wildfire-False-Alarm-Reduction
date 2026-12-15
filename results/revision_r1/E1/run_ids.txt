@@ -1,0 +1,25 @@
+# E1 사용 실험 ID — 탐지기(RTX A5000, _a5k)
+# 기존 S3600(다시 학습하지 않음, 기존 결과 runs/analysis_43/far_runs_w87.csv와 같은 값)
+waam_dfireF1n3c3600_s3_a5k
+waam_dfireF1n3c3600_s4_a5k
+waam_dfireF1n3c3600_s5_a5k
+v8n_dfireF1n3c3600_s3_a5k
+v8n_dfireF1n3c3600_s4_a5k
+v8n_dfireF1n3c3600_s5_a5k
+# 추가(seed 6·7)
+waam_dfireF1n3c3600_s6_a5k
+waam_dfireF1n3c3600_s7_a5k
+v8n_dfireF1n3c3600_s6_a5k
+v8n_dfireF1n3c3600_s7_a5k
+# 새 학습 A안(12/14 20:27~12/15 06:00)
+waam_dfireF1n3eq3600_s3_a5k
+waam_dfireF1n3eq3600_s4_a5k
+waam_dfireF1n3eq3600_s5_a5k
+v8n_dfireF1n3eq3600_s3_a5k
+v8n_dfireF1n3eq3600_s4_a5k
+v8n_dfireF1n3eq3600_s5_a5k
+# 추가 A안(seed 6·7, 12/15 01:10~07:45)
+waam_dfireF1n3eq3600_s6_a5k
+waam_dfireF1n3eq3600_s7_a5k
+v8n_dfireF1n3eq3600_s6_a5k
+v8n_dfireF1n3eq3600_s7_a5k

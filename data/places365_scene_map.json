@@ -1,0 +1,4 @@
+{"fog_steam":["/h/hot_spring","/s/sauna"],
+ "water":["/w/waterfall","/c/creek","/r/river","/o/ocean","/c/coast","/b/beach","/l/lake/natural","/w/wave","/r/raft","/f/fountain","/m/marsh","/s/swamp","/w/watering_hole","/m/moat/water","/u/underwater/ocean_deep","/a/aquarium","/w/water_park","/s/swimming_pool/outdoor"],
+ "snow_ice":["/c/crevasse","/g/glacier","/i/iceberg","/i/igloo","/i/ice_floe","/i/ice_shelf","/m/mountain_snowy","/s/snowfield","/s/ski_slope","/s/ski_resort","/i/ice_skating_rink/outdoor"],
+ "volcano_like":["/v/volcano","/b/badlands","/c/canyon","/d/desert/sand","/d/desert/vegetation","/d/desert_road"]}

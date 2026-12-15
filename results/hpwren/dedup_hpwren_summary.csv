@@ -1,0 +1,7 @@
+pool,n_pool,md5_exact,dhash_eq0,dhash_le4,dhash_le8
+pool_G_train10000,10000,0,0,150,923
+pool_S3600,3600,0,0,159,1001
+pool_O_train1000,1000,0,0,43,482
+dfire_train,13776,0,0,164,1522
+dfire_val,3445,0,25,170,1111
+pool_G_probe3000,3000,0,0,50,660

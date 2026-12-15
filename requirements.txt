@@ -1,0 +1,13 @@
+# Versions used in the study (RTX A5000 server, Python 3.12.3)
+# torch / torchvision: install the CUDA 12.1 builds from https://pytorch.org
+torch==2.5.1
+torchvision==0.20.1
+# ultralytics==8.4.9 with the WAE-YOLO patch (https://github.com/CBNU-CV-Lab/WAE-YOLO), installed in editable mode
+numpy==2.3.5
+pandas==3.0.1
+pillow==12.0.0
+pyarrow==24.0.0
+PyYAML==6.0.3
+scipy==1.17.1
+matplotlib==3.10.8
+opencv-python==4.13.0.92

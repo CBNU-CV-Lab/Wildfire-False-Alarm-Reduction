@@ -1,0 +1,135 @@
+{
+ "tag": "r6_261018s67",
+ "source_config": "runs/analysis_62/C3_04_final_config_261018s67.json",
+ "source_config_md5": "94d553f5",
+ "source_registry": "runs/analysis_62/C3_01_model_registry_261018s67.csv",
+ "rule": "serial (select_v2 B-3 seq): keep c >= t_D; among survivors 0.25<=c<u_d call verifier, keep if score >= t where score = c*v (V-in/V-ext) or calibrate(c,T)*v (C+V-in/C+V-ext); c >= u_d kept without call",
+ "frozen_at": "2026-10-30T01:05",
+ "note": "r5 설정(latency_cfg_r4_261018s67.json a9d609c5)에 V-in/C+V-in(같은 C3_04 per_run_cond) 추가. 결과를 보고 바꾸지 않음.",
+ "entries": [
+  {
+   "name": "WAAM|Base",
+   "run": "waam_dfireF1_s3_a5k",
+   "detector_ckpt": "runs/detect/runs/waam_dfireF1_s3_a5k/weights/best.pt",
+   "detector_md5": "d5bd6db1",
+   "verifier_in_ckpt": "runs/verify_v2/waam_dfireF1_s3_a5k/V_in.pt",
+   "verifier_in_md5": "fa4d93b6",
+   "verifier_ext_ckpt": "runs/verify_v2/waam_dfireF1_s3_a5k/V_ext.pt",
+   "verifier_ext_md5": "05b912ac",
+   "t_D": 0.2634553909301758,
+   "Vin": {
+    "T": null,
+    "u_d": 0.8,
+    "t": 0.09928111609382562
+   },
+   "CVin": {
+    "T": 0.604527578674179,
+    "u_d": 0.8,
+    "t": 0.06397176979477488
+   },
+   "Vext": {
+    "T": null,
+    "u_d": 0.6,
+    "t": 0.2579456527309958
+   },
+   "CVext": {
+    "T": 0.604527578674179,
+    "u_d": 0.6,
+    "t": 0.14831816597185804
+   }
+  },
+  {
+   "name": "YOLOv8n|Base",
+   "run": "v8n_dfireF1_s3_a5k",
+   "detector_ckpt": "runs/detect/runs/v8n_dfireF1_s3_a5k/weights/best.pt",
+   "detector_md5": "6c83423a",
+   "verifier_in_ckpt": "runs/verify_v2/v8n_dfireF1_s3_a5k/V_in.pt",
+   "verifier_in_md5": "d1049d18",
+   "verifier_ext_ckpt": "runs/verify_v2/v8n_dfireF1_s3_a5k/V_ext.pt",
+   "verifier_ext_md5": "aa86d2ca",
+   "t_D": 0.2707482576370239,
+   "Vin": {
+    "T": null,
+    "u_d": 0.5,
+    "t": 0.07442907980537639
+   },
+   "CVin": {
+    "T": 0.6000280988218276,
+    "u_d": 0.5,
+    "t": 0.055030335938048645
+   },
+   "Vext": {
+    "T": null,
+    "u_d": 0.5,
+    "t": 0.2642636878155713
+   },
+   "CVext": {
+    "T": 0.6000280988218276,
+    "u_d": 0.5,
+    "t": 0.15629226551049435
+   }
+  },
+  {
+   "name": "WAAM|HN3600",
+   "run": "waam_dfireF1n3c3600_s3_a5k",
+   "detector_ckpt": "runs/detect/runs/waam_dfireF1n3c3600_s3_a5k/weights/best.pt",
+   "detector_md5": "115f59ee",
+   "verifier_in_ckpt": "runs/verify_v2/waam_dfireF1n3c3600_s3_a5k/V_in.pt",
+   "verifier_in_md5": "9a3888cd",
+   "verifier_ext_ckpt": "runs/verify_v2/waam_dfireF1n3c3600_s3_a5k/V_ext.pt",
+   "verifier_ext_md5": "8c413c54",
+   "t_D": 0.2636181116104126,
+   "Vin": {
+    "T": null,
+    "u_d": 0.5,
+    "t": 0.10180443923986315
+   },
+   "CVin": {
+    "T": 0.5961108234483139,
+    "u_d": 0.5,
+    "t": 0.06944048206074138
+   },
+   "Vext": {
+    "T": null,
+    "u_d": 0.5,
+    "t": 0.2513173699029494
+   },
+   "CVext": {
+    "T": 0.5961108234483139,
+    "u_d": 0.5,
+    "t": 0.1398393484940311
+   }
+  },
+  {
+   "name": "YOLOv8n|HN3600",
+   "run": "v8n_dfireF1n3c3600_s3_a5k",
+   "detector_ckpt": "runs/detect/runs/v8n_dfireF1n3c3600_s3_a5k/weights/best.pt",
+   "detector_md5": "8c8fb283",
+   "verifier_in_ckpt": "runs/verify_v2/v8n_dfireF1n3c3600_s3_a5k/V_in.pt",
+   "verifier_in_md5": "3bcc2ea9",
+   "verifier_ext_ckpt": "runs/verify_v2/v8n_dfireF1n3c3600_s3_a5k/V_ext.pt",
+   "verifier_ext_md5": "e43ebd65",
+   "t_D": 0.2610587477684021,
+   "Vin": {
+    "T": null,
+    "u_d": 0.5,
+    "t": 0.09093398950156129
+   },
+   "CVin": {
+    "T": 0.6022274543031376,
+    "u_d": 0.5,
+    "t": 0.05858924347975337
+   },
+   "Vext": {
+    "T": null,
+    "u_d": 0.7,
+    "t": 0.2557108637378924
+   },
+   "CVext": {
+    "T": 0.6022274543031376,
+    "u_d": 0.7,
+    "t": 0.14498484226247352
+   }
+  }
+ ]
+}

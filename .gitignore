@@ -1,0 +1,12 @@
+runs/
+data/lists/
+data/materialized/
+data/dfire_g2_val_dir/
+data/*.yaml
+data/DFire/
+data/FASDD/
+data/places365/
+*.pt
+*.parquet
+__pycache__/
+.DS_Store
