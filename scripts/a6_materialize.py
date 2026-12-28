@@ -18,7 +18,7 @@ Usage (all roots are directories you prepared):
   python scripts/a6_materialize.py --dfire data/DFire --coco /path/to/coco/train2017 \
       --openimages /path/to/openimages/validation --commons /path/to/commons_images \
       --fasdd /path/to/FASDD [--skyfinder /path/to/skyfinder] [--conditions nGc3600 ndup3600 ...]
-D-Fire must be arranged as <dfire>/{train,val,test}/{images,labels} following data/lists_public/splits/.
+D-Fire keeps its original layout <dfire>/{train,test}/{images,labels}; the fold-1 validation images are in the train folder.
 """
 import argparse, csv, glob, os, sys
 
@@ -104,11 +104,13 @@ def main():
         used = set(split['train'])
         out = list(split['train'])
         k = 0
+        rep = {}
         for i in ids:
             p = local(i)
             if p in used:                     # repeated entry -> distinct link (as in the study)
                 k += 1
-                d = os.path.abspath(f'data/materialized/{c}/images/r{k}_{os.path.basename(p)}')
+                rep[p] = rep.get(p, 0) + 1    # per-file repeat index keeps the links in file-name order
+                d = os.path.abspath(f'data/materialized/{c}/images/r{rep[p]}_{os.path.basename(p)}')
                 os.makedirs(os.path.dirname(d), exist_ok=True)
                 if not os.path.lexists(d):
                     os.symlink(p, d)

@@ -1,0 +1,49 @@
+{
+ "ckpt": "runs/verify7/ckpt/YOLOv8n_seed1_MobileNetV3Small_crop2.0_masked_0924_v1.pt",
+ "ckpt_md5": "ad4b764145b8bf7587484038cacc959f",
+ "detector": "YOLOv8n",
+ "seed": 1,
+ "backbone": "mnv3s",
+ "ratio": 2.0,
+ "cond": "masked",
+ "n_params": 1518881,
+ "ckpt_epoch": 1,
+ "ckpt_val_loss": 0.6333376653179752,
+ "val_manifest": "runs/verify/manifest/detection_manifest_YOLOv8n_seed1_validation_260917_v1.csv",
+ "u_cmp": 0.8,
+ "c_min": 0.25,
+ "match_iou": 0.5,
+ "dr_limit_pp": 1.0,
+ "n_val_images": 3445,
+ "n_gt": {
+  "Fire": 2155,
+  "Smoke": 1890
+ },
+ "n_det": 3574,
+ "n_band": 2974,
+ "n_tau_candidates": 2975,
+ "n_feasible": 76,
+ "base": {
+  "tp_fire": 1372,
+  "tp_smoke": 1425,
+  "fp": 777,
+  "R_fire": 0.6366589327146172,
+  "R_smoke": 0.753968253968254
+ },
+ "tau_cmp": 0.05096063414950702,
+ "after": {
+  "tp_fire": 1351,
+  "tp_smoke": 1412,
+  "fp": 737,
+  "R_fire": 0.6269141531322506,
+  "R_smoke": 0.7470899470899471
+ },
+ "dR_fire_pp": 0.9744779582366525,
+ "dR_smoke_pp": 0.6878306878306817,
+ "fp_reduction": 40,
+ "fp_reduction_rate": 0.05148005148005148,
+ "n_removed": 74,
+ "n_removed_tp": 34,
+ "sweep_sec": 23.1,
+ "date": "2026-09-24T07:49:58"
+}

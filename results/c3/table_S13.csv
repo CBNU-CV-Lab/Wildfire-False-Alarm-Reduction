@@ -1,0 +1,9 @@
+training_condition,method,n,relative_IAR_change_pct,ci95_lo,ci95_hi
+Base,V-in,10,3.3,1.0,5.8
+Base,V-ext,10,-44.1,-46.7,-41.5
+Base,C+V-in,10,2.6,0.5,4.9
+Base,C+V-ext,10,-42.9,-45.4,-40.2
+HN3600,V-in,10,4.9,3.2,6.6
+HN3600,V-ext,10,-22.6,-26.5,-18.6
+HN3600,C+V-in,10,4.2,2.7,5.8
+HN3600,C+V-ext,10,-19.7,-23.4,-15.9

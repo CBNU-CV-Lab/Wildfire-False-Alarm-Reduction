@@ -1,0 +1,8 @@
+backbone,crop,n_params,WAE-YOLO,YOLOv8n,mean,stage
+mnv3s,2.0,1518881,5.06,6.64,5.85,backbone
+r18,2.0,11177025,5.2,5.19,5.19,backbone
+effb0,2.0,4008829,3.37,4.23,3.8,backbone
+mnv3s,1.0,1518881,3.37,3.38,3.38,crop
+mnv3s,1.5,1518881,5.34,5.07,5.2,crop
+mnv3s,2.0,1518881,5.06,6.64,5.85,crop
+mnv3s,2.5,1518881,5.76,3.26,4.51,crop

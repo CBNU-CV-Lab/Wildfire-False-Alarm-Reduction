@@ -25,8 +25,10 @@ All images come from the public datasets listed below; this repository only list
 | `train.py` | Detector training (640, batch 16, 200 epochs, SGD lr0 0.01, weight decay 5e-4, patience 30, from scratch) |
 | `eval_harness.py` | Detector inference and matching; writes one per-box table per run and evaluation set (confidence 0.10 caches are used for all operating-point analyses) |
 | `scripts/verify_v2/v2.py` | Verifier crop building, training (`train`), and scoring (`score`); helpers in `scripts/verify7/common.py`, `final_common.py` |
+| `scripts/verify/`, `scripts/verify7/{crop_extract,train_clf,fuse_eval,rank_candidates}.py` | Verifier configuration selection (backbone, crop expansion, input representation; Tables S1 and S2): detection lists, crops, training, evaluation, ranking |
 | `scripts/far_rescore.py` | C1: per-run operating point t_ref (fixed D-Fire Validation recall), IAR/FAR on each probe, paired contrasts |
 | `scripts/verify_v2/c3_compare.py` | C3: method-specific operating points on D-Fire Validation (1.0 pp recall budget per class), evaluation, paired contrasts |
+| `scripts/verify_v2/dv_final_261030.py` | C3 comparison with the validation TP counts of D as lower bounds (Table S13) |
 | `scripts/verify_v2/c2_residual.py`, `c2_residual_cvin.py` | C2: FP error types and residual FPs |
 | `scripts/hpwren_compare.py` | HPWREN pre-ignition camera-level alarm analysis |
 | `scripts/verify7/latency_ch11_r5.py`, `latency_ch11_r6.py` | GPU processing-time measurement |
@@ -74,7 +76,7 @@ Verifier training and scoring ran on CPU. See `requirements.txt`.
 All commands run from the repository root.
 
 1. Install Ultralytics 8.4.9 with the WAE-YOLO patch (see the WAE-YOLO README) and `pip install -r requirements.txt`.
-2. Download the datasets; arrange D-Fire as `data/DFire/{train,val,test}/{images,labels}` following `data/lists_public/splits/`; put Places365 `val_256` and `meta/` under `data/places365/`.
+2. Download the datasets; keep D-Fire in its original layout `data/DFire/{train,test}/{images,labels}` (the fold-1 validation images are a subset of the official `train` folder, listed in `data/lists_public/splits/dfire_val.txt`); put Places365 `val_256` and `meta/` under `data/places365/`.
 3. Rebuild the lists and YAMLs:
    ```bash
    python scripts/a6_materialize.py --dfire data/DFire --coco <coco/train2017> --openimages <openimages/validation> \

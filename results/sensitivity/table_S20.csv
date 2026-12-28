@@ -1,0 +1,5 @@
+contrast,reduction_pct,loo_min,loo_max,bootstrap_lo,bootstrap_hi,n_resamples
+WAE-YOLO G3600/DUP3600,49.6,47.6,51.5,43.3,55.1,3125
+YOLOv8n G3600/DUP3600,41.8,40.9,43.3,38.7,44.5,3125
+Base V-ext/D,46.1,45.7,46.7,44.6,47.2,3125
+HN3600 V-ext/D,22.9,21.0,23.9,19.6,26.5,3125
